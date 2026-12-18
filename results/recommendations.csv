@@ -1,0 +1,25 @@
+reason,monthly_volume,annual_spend,recommendation,runner_up,net_value,wave,recommendation_holds,in_wave_1,automation_allowed,auto_rate,error_rate
+order_status,42000,2116800.0,automate,fix,1733120.4,Wave 1,0.984,1.0,True,0.9025,0.03
+late_delivery,38000,2280000.0,automate,assist,753883.2,Wave 1,1.0,0.615,True,0.5984,0.0675
+refund_status,19000,1094400.0,automate,fix,681060.0000000001,Wave 1,1.0,0.903,True,0.81,0.03
+missing_item,21000,1537200.0,automate,assist,566284.8,Wave 1,1.0,0.49,True,0.5984,0.045
+cancel_order,16000,883199.9999999999,automate,fix,357323.52,Wave 2,0.967,0.018,True,0.6732,0.045
+coupon_not_applied,15000,810000.0,automate,fix,329856.96,Wave 2,0.781,0.0,True,0.6732,0.045
+wrong_item,13000,951600.0,automate,assist,293414.4,Wave 2,1.0,0.0,True,0.5984,0.045
+payment_failed,14000,924000.0,fix,automate,282000.0,Wave 2,0.907,0.0,True,0.45600000000000007,0.09
+promo_rules_question,11000,501600.0,automate,fix,268710.6,Wave 2,0.978,0.018,True,0.855,0.03
+unrecognised_charge,7000,756000.0,fix,keep,228000.0,Wave 2,1.0,0.0,False,0.2688,0.11249999999999999
+login_problem,12000,576000.0,automate,fix,198530.68800000002,Wave 2,0.799,0.0,True,0.6336,0.045
+refund_request,17000,1530000.0,automate,assist,167444.3999999999,Wave 2,0.263,0.0,True,0.3989999999999999,0.06
+fee_complaint,9500,592800.0,fix,automate,156400.0,Wave 2,0.778,0.0,True,0.5280000000000001,0.0675
+duplicate_charge,6000,576000.0,fix,keep,145600.0,Wave 2,0.89,0.0,False,0.5168,0.09
+address_change,7000,327600.0,fix,automate,126560.0,Wave 2,0.433,0.0,True,0.855,0.03
+partner_payout,4200,529200.0,fix,assist,108140.0,Wave 2,0.919,0.0,True,0.3989999999999999,0.06
+account_blocked,9000,918000.0,fix,keep,101300.0,Wave 2,0.749,0.0,False,0.22880000000000003,0.11249999999999999
+delivery_area_question,5200,224640.0,fix,automate,39856.0,Wave 3,0.575,0.0,True,0.8075,0.03
+app_crash,8000,422400.00000000006,assist,keep,18950.40000000001,Wave 3,0.818,0.0,True,0.2508,0.06
+partner_onboarding,2800,403200.0,assist,fix,7737.600000000006,Wave 3,0.495,0.0,True,0.2964,0.06
+courier_behaviour,3500,399000.0,keep,assist,0.0,Wave 3,1.0,0.0,False,0.192,0.11249999999999999
+food_safety_complaint,900,194400.0,keep,fix,0.0,Wave 3,1.0,0.0,False,0.10400000000000001,0.135
+feedback_suggestion,4000,153600.0,keep,fix,0.0,Wave 3,1.0,0.0,True,0.5599999999999999,0.03
+data_privacy_request,600,180000.0,keep,fix,0.0,Wave 3,1.0,0.0,False,0.2688,0.075
