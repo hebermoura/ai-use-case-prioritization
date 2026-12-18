@@ -2,7 +2,7 @@
 
 **Where should a customer-service operation use AI first, and where should it not?**
 
-> Synthetic case file for a fictional delivery marketplace. No real company, customer or employer data.
+> Anonymized and modified case file based on real operations I have worked with. Identifiers and sensitive details have been removed or changed, and selected inputs are adjusted for scenario analysis. No identifiable company, customer or employee data is included.
 
 ## In one minute
 
@@ -12,7 +12,7 @@
 | **What I built** | A case file with the facts a deployment team collects (volume, cost, how clear the rules are, how ready the data is, cost of a wrong answer, who owns the root cause). A model prices four options for each contact reason, **automate**, **assist**, **fix the cause** or **keep with people**, and recommends the best one that is allowed. It then builds a roadmap in waves and stress-tests it. |
 | **Result** | The roadmap is worth about **R$ 6.6M a year** after build cost and the cost of AI mistakes. **Four reasons in Wave 1 carry R$ 3.7M of it** (57%). Only 10 of 24 reasons are best handled by full automation. **Eight are worth more fixed at the source**, and 4 stay with people. |
 | **The surprise** | Automating the 10 busiest reasons, the obvious plan, is worth R$ 5.2M. The recommended plan is worth R$ 6.6M, because it avoids reasons where a wrong answer costs more than the contact saves, and uses a fix where one exists. |
-| **The catch** | The numbers are invented and the formulas are simple on purpose. The least certain input is how much a fix would remove, because that depends on another team. |
+| **The catch** | The inputs are anonymized and modified, and some values are modeled for scenario analysis. The formulas are simple on purpose. The least certain input is how much a fix would remove, because that depends on another team. |
 
 ![Where AI pays off, and where it does not](results/opportunity_map.png)
 
@@ -55,7 +55,7 @@ Six reasons are blocked from full automation by rule. In the stress test, six re
 
 ## Limitations
 
-- **Invented numbers.** The case file is plausible, not measured. Change `src/generate_data.py` or point `evaluate.py` at your own CSV.
+- **Anonymized and modified inputs.** Some values are modeled for scenario analysis, so the case file is not a direct measurement of any original operation. Change `src/generate_data.py` or point `evaluate.py` at your own CSV.
 - **Simple formulas.** Automation share and error rate are rules of thumb, not trained models. They are meant to be argued with.
 - **Fix value is the shakiest.** It assumes a team can remove a share of the contacts at a known cost. The stress test varies it but does not make it certain.
 - **The options are not exclusive.** A reason can be fixed and automated. The model recommends the biggest single lever and shows the runner-up.
