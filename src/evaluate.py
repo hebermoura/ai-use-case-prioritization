@@ -81,17 +81,19 @@ def main() -> None:
     # --- report ---------------------------------------------------------------------------
     money = lambda v: f"R$ {v / 1e6:,.1f}M" if abs(v) >= 1e6 else f"R$ {v / 1e3:,.0f}k"  # noqa: E731
     lines = [
-        "# Use-case prioritisation (synthetic case file)",
+        "# Use-case prioritisation (anonymized and modified scenario)",
         "",
         f"{len(rec)} contact reasons, {rec['monthly_volume'].sum():,.0f} contacts a month, {money(rec['annual_spend'].sum())} a year in handling cost.",
         "",
+        "Inputs are anonymized and modified from real operations; some values are modeled for scenario analysis. All values below are illustrative model outputs, not realized or validated savings.",
+        "",
         "## Headline",
         "",
-        f"- The roadmap is worth **{money(total)} a year** after build cost and the cost of AI mistakes.",
+        f"- Under these assumptions, the roadmap estimates **{money(total)} in illustrative annual net value** after modeled build costs and AI error costs.",
         f"- Only {by_rec.loc['automate', 'count']:.0f} of {len(rec)} reasons are best handled by full automation. "
         f"{by_rec.loc['fix', 'count']:.0f} are better fixed at the source ({money(by_rec.loc['fix', 'sum'])} of the value), "
         f"{by_rec.loc['assist', 'count']:.0f} get AI assistance and {by_rec.loc['keep', 'count']:.0f} stay with people.",
-        f"- The tempting plan, automating the 10 busiest reasons whatever they are, is worth {money(naive)}, against {money(total)} for the recommended plan.",
+        f"- In this scenario, automating the 10 busiest reasons estimates {money(naive)} in annual net value, against {money(total)} for the recommended plan.",
         f"- {len(blocked)} reasons are blocked from full automation by rule (regulated, complex or very expensive to get wrong).",
         "",
         "![Opportunity map](opportunity_map.png)",
