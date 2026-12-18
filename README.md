@@ -10,9 +10,9 @@
 |---|---|
 | **Question** | An operation handles 24 kinds of contact and wants to use AI. Which ones first? Which ones should AI never touch? |
 | **What I built** | A case file with the facts a deployment team collects (volume, cost, how clear the rules are, how ready the data is, cost of a wrong answer, who owns the root cause). A model prices four options for each contact reason, **automate**, **assist**, **fix the cause** or **keep with people**, and recommends the best one that is allowed. It then builds a roadmap in waves and stress-tests it. |
-| **Result** | The roadmap is worth about **R$ 6.6M a year** after build cost and the cost of AI mistakes. **Four reasons in Wave 1 carry R$ 3.7M of it** (57%). Only 10 of 24 reasons are best handled by full automation. **Eight are worth more fixed at the source**, and 4 stay with people. |
-| **The surprise** | Automating the 10 busiest reasons, the obvious plan, is worth R$ 5.2M. The recommended plan is worth R$ 6.6M, because it avoids reasons where a wrong answer costs more than the contact saves, and uses a fix where one exists. |
-| **The catch** | The inputs are anonymized and modified, and some values are modeled for scenario analysis. The formulas are simple on purpose. The least certain input is how much a fix would remove, because that depends on another team. |
+| **Result** | Under the case assumptions, the model estimates **R$ 6.6M in illustrative annual net value** after modeled build costs and AI error costs; this is not measured or validated savings. **Four Wave 1 reasons account for R$ 3.7M** of that scenario output (57%). Only 10 of 24 reasons are recommended for full automation. **Eight are recommended for fixing at the source**, and 4 stay with people. |
+| **The surprise** | In this scenario, automating the 10 busiest reasons estimates R$ 5.2M in annual net value; the recommended plan estimates R$ 6.6M by accounting for error costs and fix-first opportunities. Both are model outputs under the stated assumptions, not realized or validated savings. |
+| **The catch** | The inputs are anonymized and modified from real operations, and some values are modeled for scenario analysis. The formulas are intentionally simple. The R$ 6.6M figure is an illustrative model output, not a forecast or realized saving. The least certain input is how much a fix would remove, because that depends on another team. |
 
 ![Where AI pays off, and where it does not](results/opportunity_map.png)
 
@@ -30,7 +30,7 @@
 
 ## Results
 
-| Wave | Reasons | Net value per year |
+| Wave | Reasons | Illustrative model output per year |
 |---|---|---|
 | Wave 1 | 4 (order status, late delivery, refund status, missing item) | R$ 3.7M |
 | Wave 2 | 13 | R$ 2.8M |
