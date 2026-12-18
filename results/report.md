@@ -1,12 +1,14 @@
-# Use-case prioritisation (synthetic case file)
+# Use-case prioritisation (anonymized and modified scenario)
 
 24 contact reasons, 285,700 contacts a month, R$ 18.9M a year in handling cost.
 
+Inputs are anonymized and modified from real operations; some values are modeled for scenario analysis. All values below are illustrative model outputs, not realized or validated savings.
+
 ## Headline
 
-- The roadmap is worth **R$ 6.6M a year** after build cost and the cost of AI mistakes.
+- Under these assumptions, the roadmap estimates **R$ 6.6M in illustrative annual net value** after modeled build costs and AI error costs.
 - Only 10 of 24 reasons are best handled by full automation. 8 are better fixed at the source (R$ 1.2M of the value), 2 get AI assistance and 4 stay with people.
-- The tempting plan, automating the 10 busiest reasons whatever they are, is worth R$ 5.2M, against R$ 6.6M for the recommended plan.
+- In this scenario, automating the 10 busiest reasons estimates R$ 5.2M in annual net value, against R$ 6.6M for the recommended plan.
 - 6 reasons are blocked from full automation by rule (regulated, complex or very expensive to get wrong).
 
 ![Opportunity map](opportunity_map.png)
