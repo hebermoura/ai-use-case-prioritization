@@ -1,10 +1,10 @@
-"""A case file for a fictional delivery marketplace's customer-service operation.
+"""An anonymized and modified case file based on customer-service operations I have worked with.
 
-24 contact reasons, each described by the facts a deployment team collects in the first weeks:
-how many contacts, what each costs, how clear the rules are, how ready the data is, how expensive a
-wrong answer is, who owns the root cause and how much a fix would remove.
-
-All numbers are invented to be plausible. Nothing comes from a real company.
+It covers 24 contact reasons and the facts a deployment team may collect: contact volume and cost,
+rule clarity, data readiness, the cost of a wrong answer, root-cause ownership and the estimated effect
+and cost of a fix. Identifiers and sensitive details have been removed or changed. Some inputs are
+modeled for scenario analysis, so generated results are illustrative and are not measured savings from
+an original operation.
 """
 from __future__ import annotations
 
